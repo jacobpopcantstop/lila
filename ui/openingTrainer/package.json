@@ -1,0 +1,11 @@
+{
+  "name": "openingTrainer",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "lib": "workspace:*"
+  },
+  "build": {
+    "bundle": "src/openingTrainer.ts"
+  }
+}

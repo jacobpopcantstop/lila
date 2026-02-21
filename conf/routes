@@ -152,6 +152,12 @@ POST  /feed/:id/edit                   controllers.Feed.update(id)
 POST  /feed/:id/delete                 controllers.Feed.delete(id)
 GET   /feed.atom                       controllers.Feed.atom
 
+# Opening Trainer
+GET   /opening-trainer                 controllers.OpeningTrainer.index
+POST  /opening-trainer/start           controllers.OpeningTrainer.start
+POST  /opening-trainer/move/:sessionId controllers.OpeningTrainer.move(sessionId)
+GET   /opening-trainer/result/:sessionId controllers.OpeningTrainer.result(sessionId)
+
 # Opening
 GET   /opening                         controllers.Opening.index(q: Option[String] ?= None)
 POST  /opening/config/:key             controllers.Opening.config(key)

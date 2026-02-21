@@ -1,0 +1,40 @@
+.opening-trainer__feedback {
+  padding: 0.8em;
+  border-left: 4px solid $c-border;
+  background: $c-bg-box;
+  border-radius: 0 4px 4px 0;
+
+  &.empty {
+    color: $c-font-dim;
+    font-style: italic;
+    border-left-color: $c-primary;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
+    margin-bottom: 0.3em;
+  }
+
+  &__label {
+    font-weight: bold;
+    font-size: 1.05em;
+  }
+
+  &__san {
+    font-weight: bold;
+    font-size: 1.1em;
+  }
+
+  &__detail {
+    font-size: 0.9em;
+    color: $c-font-dim;
+    margin-bottom: 0.2em;
+  }
+
+  &__accuracy {
+    font-size: 0.85em;
+    color: $c-font-dimmer;
+  }
+}

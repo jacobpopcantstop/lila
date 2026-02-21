@@ -1,0 +1,89 @@
+.opening-trainer__moves {
+  margin-top: 1em;
+  max-height: 200px;
+  overflow-y: auto;
+
+  &.empty {
+    display: none;
+  }
+
+  &__move {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.3em 0.6em;
+    border-left: 3px solid $c-border;
+    margin-bottom: 2px;
+    font-size: 0.9em;
+    background: $c-bg-box;
+
+    &:hover {
+      background: $c-bg-zebra;
+    }
+  }
+
+  &__num {
+    color: $c-font-dim;
+    min-width: 2.5em;
+    font-size: 0.85em;
+  }
+
+  &__san {
+    font-weight: bold;
+  }
+
+  &__cp {
+    font-size: 0.8em;
+    margin-left: auto;
+  }
+}
+
+.opening-trainer__play {
+  &__side {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+  }
+
+  &__header {
+    h2 {
+      font-size: 1.3em;
+      margin: 0 0 0.5em;
+    }
+  }
+
+  &__progress {
+    margin-bottom: 0.5em;
+  }
+
+  &__progress-bar {
+    height: 6px;
+    background: $c-border;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  &__progress-fill {
+    height: 100%;
+    background: $c-primary;
+    border-radius: 3px;
+    transition: width 0.3s ease;
+  }
+
+  &__progress-text {
+    display: block;
+    text-align: center;
+    font-size: 0.85em;
+    color: $c-font-dim;
+    margin-top: 0.3em;
+  }
+
+  &__thinking {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.5em;
+    color: $c-font-dim;
+    font-style: italic;
+  }
+}

@@ -83,6 +83,7 @@ lazy val modules = Seq(
   shutup, appeal, irc, explorer, learn, event, coach,
   practice, evalCache, irwin, bot, racer, cms, i18n, jsBot,
   socket, bookmark, studySearch, gameSearch, forumSearch, teamSearch,
+  openingTrainer,
 )
 
 lazy val moduleRefs = modules map projectToRef
@@ -303,6 +304,11 @@ lazy val tutor = module("tutor",
 lazy val opening = module("opening",
   Seq(memo, ui),
   tests.bundle
+)
+
+lazy val openingTrainer = module("openingTrainer",
+  Seq(tree, memo, ui),
+  Seq()
 )
 
 lazy val gathering = module("gathering",
